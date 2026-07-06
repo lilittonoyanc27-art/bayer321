@@ -1,0 +1,6 @@
+{
+  "name": "Spanish-Armenian Reader",
+  "description": "An interactive Spanish learning application with Armenian translation, vocabulary highlights, sentence audio synthesis, and a reading comprehension quiz.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
